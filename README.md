@@ -196,7 +196,7 @@ Team roles follow [project_management/team_organization.md](project_management/t
 
 Full planning, progress, technical decisions, risk analysis, acceptance checks,
 and screenshots are located in the
-[project_management/](project_management/README.md) directory.
+[project_management/](project_management/) directory.
 
 ## Resources
 
