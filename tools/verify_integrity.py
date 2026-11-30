@@ -40,7 +40,7 @@ def _artifact_path(relative: str) -> Path:
 
 def _load_manifest() -> dict[str, str]:
     """Load the original pre-development SHA-256 inventory defensively."""
-    manifest_path = ROOT / "project_management/artifact_hashes.json"
+    manifest_path = ROOT / "tools/artifact_hashes.json"
     with manifest_path.open(encoding="utf-8") as source:
         raw: object = json.load(source)
     if not isinstance(raw, dict) or not raw:

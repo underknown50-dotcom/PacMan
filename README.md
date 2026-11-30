@@ -118,7 +118,7 @@ directory, calls `flush()` and `os.fsync()`, and swaps it in with
 
 Levels are generated using the unmodified external wheel
 `vendor/mazegenerator-2.1.0-py3-none-any.whl` (checksum verified in
-[artifact_hashes.json](project_management/artifact_hashes.json)):
+[artifact_hashes.json](tools/artifact_hashes.json)):
 
 ```python
 from mazegenerator import MazeGenerator
